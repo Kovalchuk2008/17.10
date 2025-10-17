@@ -1,0 +1,28 @@
+#Cards
+{
+    display: flex;
+    justify-content: space-around;
+}
+#card1, #card2, #card3
+{
+    border-radius: 6px;
+    width: 20%;
+    text-align: center;
+    background-color: #66a5ad;
+}
+#card1 div, #card2 div, #card3 div { 
+     background-color: black;
+}
+#card1 p, #card2 p, #card3 p {
+     background-color: #c4dfe6;
+}
+#card1 img
+{
+    width: 60%;
+}
+#card2 img{
+width: 50%;
+}
+#card3 img{
+width: 65%;
+}
